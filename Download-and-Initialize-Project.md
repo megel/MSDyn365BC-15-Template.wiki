@@ -1,4 +1,4 @@
-## Use the Template with PowerShell
+## Download and Initialize Project with PowerShell
 
 Run the following script in your project folder (e.g. `c:\MyProject\`):
 
