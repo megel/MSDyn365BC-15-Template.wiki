@@ -1,3 +1,2 @@
-# How-to Start:
-
+* [Repository Template for MSDyn365BC Projects @ never-stop-learning.de](https://never-stop-learning.de/repository-template-for-msdyn365bc-projects)
 * [Download and Initialize Project](https://github.com/megel/MSDyn365BC-15-Template/wiki/Download-and-Initialize-Project)
